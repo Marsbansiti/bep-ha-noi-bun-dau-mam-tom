@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bún đậu mắm tôm — Bếp Hà Nội</title>
+  <meta name="description" content="A hand-illustrated guide to making bún đậu mắm tôm, a Hà Nội street food classic with crispy tofu, rice noodles, herbs and whipped shrimp paste.">
+  <meta name="theme-color" content="#fcf2d9">
+  <link rel="icon" href="assets/steam.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/hero.webp">
+  <link rel="preload" as="font" crossorigin href="fonts/be-vietnam-pro-latin-500-normal.woff2" type="font/woff2">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="recipe.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="sprig" viewBox="0 0 100 26">
+        <path d="M98 13C62 17 55 -2 37 8Q29 13 20 10Q32 14 41 10Q50 6 60 10Q50 10 41 14Q31 19 17 14C11 12 5 11 2 14Q9 12 22 18Q39 26 57 17Q61 15 70 16Q90 17 98 13ZM73 12Q67 0 56 4Q65 6 73 12ZM80 17Q61 16 58 24Q70 24 80 17Z" fill="currentColor"/>
+        <circle cx="14" cy="8" r="2.1" fill="currentColor"/>
+      </symbol>
+      <symbol id="floret" viewBox="0 0 32 32">
+        <g fill="currentColor"><path id="petal" d="M16 15C-2 7 17 -8 16 4Q23 -1 22 6Q21 11 16 15"/><use href="#petal" transform="rotate(72 16 16)"/><use href="#petal" transform="rotate(144 16 16)"/><use href="#petal" transform="rotate(216 16 16)"/><use href="#petal" transform="rotate(288 16 16)"/></g>
+        <circle cx="16" cy="16" r="3.5" fill="#f4c669"/>
+      </symbol>
+      <symbol id="spark" viewBox="0 0 28 34">
+        <path d="M14 0Q15 15 28 17Q15 18 14 34Q13 18 0 17Q13 15 14 0Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="ornament" viewBox="0 0 236 32">
+        <use href="#sprig" x="0" y="3" width="100" height="26"/><use href="#floret" x="102" width="32" height="32"/><use href="#sprig" transform="translate(236 3)scale(-1 1)" width="100" height="26"/>
+      </symbol>
+      <symbol id="printer" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M6 9V3H18V9M6 18H2V9H22V18H18M6 14H18V22H6Z"/><path d="M17 11.5H19"/></g>
+      </symbol>
+    </defs>
+  </svg>
+  <div aria-hidden="true" class="progress"></div>
+  <div class="phone-bar"><a class="brand" lang="vi" href="#home">Bếp Hà Nội</a></div>
+  <button id="menu-open" aria-label="Menu" data-vi-aria="Danh mục" type="button" class="float-menu" aria-controls="menu" aria-haspopup="dialog" aria-expanded="false"><span class="menu-mark"></span><span data-vi="Danh mục">Menu</span></button>
+  <dialog id="menu" class="paper" aria-label="Menu" data-vi-aria="Danh mục">
+    <button class="close" type="button" aria-label="Close" data-vi-aria="Đóng" autofocus>×</button>
+    <a class="brand" href="#home"><img src="assets/steam.svg" alt="">Bếp Hà Nội</a>
+    <nav class="menu-list">
+      <a href="#story" data-vi="Câu chuyện">The story</a>
+      <a href="#ingredients" data-vi="Nguyên liệu">Ingredients</a>
+      <a href="#recipe" data-vi="Cách làm">Recipe</a>
+      <a href="#serving" data-vi="Thưởng thức">Serving</a>
+    </nav>
+    <div class="options">
+      <button type="button" class="sound" aria-pressed="false"><span class="wave"><i></i><i></i><i></i><i></i><i></i></span><span class="sound-title">Sound off</span></button>
+      <div class="languages" role="group" aria-label="Language" data-vi-aria="Ngôn ngữ"><button type="button" lang="en" data-lang="en" aria-pressed="true">EN</button><b>/</b><button type="button" lang="vi" data-lang="vi" aria-pressed="false">VI</button></div>
+    </div>
+  </dialog>
+  <main>
+    <section id="home" class="hero paper" aria-labelledby="title">
+      <header>
+        <nav class="top-nav" aria-label="Main" data-vi-aria="Danh mục chính">
+          <a class="top-link" href="#story" data-vi="Câu chuyện">The story</a>
+          <a class="top-link" href="#ingredients" data-vi="Nguyên liệu">Ingredients</a>
+          <a class="brand" href="#home" lang="vi"><span class="brand-emblem"><svg><use href="#sprig"/></svg><img src="assets/steam.svg" alt=""><svg><use href="#sprig"/></svg></span>Bếp Hà Nội</a>
+          <a class="top-link" href="#recipe" data-vi="Cách làm">Recipe</a>
+          <a class="top-link" href="#serving" data-vi="Thưởng thức">Serving</a>
+        </nav>
+      </header>
+      <div class="scenery" aria-hidden="true">
+        <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div><div class="cloud c4"></div>
+        <div class="bird left-bird"></div><div class="bird right-bird"></div>
+        <svg class="star s1"><use href="#spark"/></svg><svg class="star s2"><use href="#spark"/></svg>
+        <svg class="star s3"><use href="#spark"/></svg><svg class="star s4"><use href="#spark"/></svg>
+        <svg class="star s5"><use href="#spark"/></svg><svg class="star s6"><use href="#spark"/></svg>
+        <svg class="star s7"><use href="#spark"/></svg><svg class="star s8"><use href="#spark"/></svg>
+      </div>
+      <div class="hero-center">
+        <h1 id="title" lang="vi">
+          <span class="word first">Bún đậu</span>
+          <span class="word second">mắm tôm</span>
+        </h1>
+        <div class="tray-wrap">
+          <img fetchpriority="high" class="platter" src="assets/hero.webp" width="2048" height="2048" style="scale:1.046" alt="A bamboo tray of fried tofu, noodles, pork, herbs and purple shrimp dip" data-vi-alt="Mẹt bún đậu với thịt luộc, chả cốm, rau thơm và bát mắm tôm">
+        </div>
+      </div>
+      <div class="hero-base">
+        <div class="options">
+          <button type="button" class="sound" aria-pressed="false"><span class="wave"><i></i><i></i><i></i><i></i><i></i></span><span class="sound-title">Sound off</span></button>
+          <div class="languages" role="group" aria-label="Language" data-vi-aria="Ngôn ngữ"><button type="button" lang="en" data-lang="en" aria-pressed="true">EN</button><b>/</b><button type="button" lang="vi" data-lang="vi" aria-pressed="false">VI</button></div>
+        </div>
+        <p class="intro" data-vi="Đậu rán giòn, bún lá mềm, rau thơm và bát mắm tôm đậm đà. Một góc Hà Nội gói gọn trong chiếc mẹt tre.">Crispy tofu, soft rice noodles, fresh herbs and a bold shrimp paste dip. A taste of Hà Nội on a bamboo tray.</p>
+        <a class="explore" href="#story"><span data-vi="Cuộn để khám phá">Scroll to explore</span><span class="mouse" aria-hidden="true"></span></a>
+      </div>
+    </section>
+    <section id="story" class="story" aria-labelledby="story-title">
+      <div class="street-scene"><img src="assets/pho.webp" width="1536" height="1024" alt="A street vendor in a conical hat hands a tray of bún đậu to a customer on a red stool in Hà Nội" data-vi-alt="Cô hàng đội nón lá trao mẹt bún đậu cho khách ngồi trên ghế nhựa ở Hà Nội"></div>
+      <div class="story-body">
+        <svg aria-hidden="true" class="orn"><use href="#ornament"/></svg>
+        <h2 id="story-title" data-vi="Chuyện bên vỉa hè">A seat on the sidewalk</h2>
+        <p data-vi="Kéo chiếc ghế nhựa lại gần. Từ chảo dầu, từng miếng đậu nóng hổi được gắp thẳng lên mẹt tre lót lá chuối. Bên cạnh là bún lá trắng ngần, mấy lát thịt chân giò, chả cốm và rau thơm.">Pull up a low plastic stool. The tofu goes straight from the pan onto a banana leaf in a shallow bamboo tray, a <i>mẹt</i>. There’s just enough room for pressed rice noodles, slices of pork, green rice patties and a pile of herbs.</p>
+        <p data-vi="Ở giữa là bát mắm tôm. Vắt chút quất rồi đánh thật nhanh đến khi nổi bọt tím hồng. Gắp miếng đậu còn giòn, thêm lá kinh giới, chấm nhẹ rồi ăn ngay.">At the center sits the <i>mắm tôm</i>. Squeeze in a little calamansi and whisk until the deep purple paste foams up pink. Dip a corner of hot tofu, add a leaf of Vietnamese balm and take the first bite.</p>
+        <a class="story-link" href="#ingredients" data-vi="Khám phá mẹt bún">Explore the tray</a>
+      </div>
+    </section>
+    <section id="ingredients" class="ingredients paper" aria-labelledby="ingredients-title">
+      <div class="ingredients-layout">
+        <div class="ingredient-head">
+          <h2 id="ingredients-title" data-vi="Nguyên liệu">Ingredients</h2>
+          <div class="portions">
+            <button type="button" class="subtract" aria-label="Fewer servings" data-vi-aria="Giảm khẩu phần">−</button>
+            <output class="count" aria-live="polite">Serves 4</output>
+            <button type="button" class="add" aria-label="More servings" data-vi-aria="Tăng khẩu phần">+</button>
+          </div>
+        </div>
+        <div class="food-map">
+          <div class="map-canvas">
+            <img loading="lazy" src="assets/hero.webp" width="2048" height="2048" style="scale:1.046" alt="">
+            <div id="hotspots"></div>
+          </div>
+          <p class="hint" data-vi="Chạm vào dấu cộng để xem từng nguyên liệu.">Select a spot on the tray to explore each ingredient.</p>
+        </div>
+        <div id="ingredients-list"></div>
+      </div>
+    </section>
+    <section id="recipe" class="recipe" aria-labelledby="recipe-title">
+      <div class="method">
+        <div class="print-header">Bếp Hà Nội</div>
+        <h2 id="recipe-title" data-vi="Cách làm">The recipe</h2>
+        <div class="recipe-info">
+          <span data-vi="Khoảng 50 phút">About 50 min</span>
+          <span class="count">Serves 4</span>
+          <button type="button" id="print"><svg aria-hidden="true"><use href="#printer"/></svg><span data-vi="In công thức">Print recipe</span></button>
+        </div>
+        <div id="steps"></div>
+      </div>
+      <div class="prep-scene"><img loading="lazy" src="assets/bep.webp" width="1254" height="1254" alt="Tofu, noodles, herbs and shrimp dip ready on a red kitchen table" data-vi-alt="Đậu phụ, bún, rau thơm và mắm tôm trên bàn bếp đỏ"></div>
+    </section>
+    <section id="serving" class="serving paper" aria-labelledby="serving-title">
+      <div class="serving-copy">
+        <div class="cloud c1"></div><div class="cloud c2"></div>
+        <svg aria-hidden="true" class="orn"><use href="#ornament"/></svg>
+        <h2 id="serving-title" lang="vi">Mời cả nhà!</h2>
+        <p data-vi="Xếp từng món quanh bát mắm tôm, để đậu rán sau cùng cho nóng giòn. Chia mắm ra từng bát nhỏ. Mỗi người tự thêm ớt, vắt quất rồi cùng ăn khi đậu còn nóng.">Gather everyone around the tray. Arrange the noodles, pork, patties and herbs around the dip, adding the hot tofu last. Give everyone a little dipping bowl, fresh chili and a wedge of calamansi to season their own.</p>
+      </div>
+      <img loading="lazy" class="family" src="assets/com.webp" width="1942" height="809" alt="A family sharing a meal of bún đậu mắm tôm at home" data-vi-alt="Cả nhà quây quần bên mẹt bún đậu mắm tôm">
+    </section>
+  </main>
+  <footer>
+    <button id="open-notes" type="button" aria-haspopup="dialog" data-vi="Ghi chú công thức">Recipe notes</button>
+    <a href="#home" class="brand" lang="vi">Bếp Hà Nội</a>
+    <a class="back" href="#home" data-vi="Về đầu trang">Back to top</a>
+  </footer>
+  <dialog id="notes" class="paper" aria-labelledby="notes-heading">
+    <button class="close" type="button" aria-label="Close" data-vi-aria="Đóng" autofocus>×</button>
+    <h2 id="notes-heading" data-vi="Ghi chú">Recipe notes</h2>
+    <p data-vi="Công thức này dùng chả cốm đã nấu chín và bún tươi. Mắm tôm có độ mặn khác nhau, nên pha ít một rồi nếm lại trước khi thêm gia vị.">This version uses cooked chả cốm and fresh, ready-to-eat rice noodles. Shrimp pastes vary in saltiness. Taste the cooked dip before adding more seasoning.</p>
+    <p data-vi="Món ăn có tôm, đậu nành và thịt lợn. Kiểm tra thành phần của chả cốm và các gia vị đóng gói nếu bạn bị dị ứng thực phẩm.">Contains shrimp, soy and pork. If you have a food allergy, check the labels on your patties and packaged seasonings, too.</p>
+    <h3 data-vi="Tham khảo">Recipe references</h3>
+    <ul>
+      <li><a href="https://vnexpress.net/doi-song-cooking-bun-dau-mam-tom-ha-noi-4886948.html" target="_blank" rel="noopener">Bùi Thủy · VnExpress Cooking</a></li>
+      <li><a href="https://saigontourist.edu.vn/cach-lam-bun-dau-mam-tom.html" target="_blank" rel="noopener">Trường Saigontourist</a></li>
+      <li><a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures" target="_blank" rel="noopener" data-vi="FoodSafety.gov · Nhiệt độ nấu an toàn">FoodSafety.gov · Cooking temperatures</a></li>
+    </ul>
+  </dialog>
+</body>
+</html>
